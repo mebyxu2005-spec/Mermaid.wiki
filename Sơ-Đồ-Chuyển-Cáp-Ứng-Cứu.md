@@ -1,8 +1,8 @@
-# Sơ Đồ Chuyển Cáp Ứng Cứu - Tuyến BB330G
+# Tuyến BB330G ADN-HIN
 **Ngày cập nhật gần nhất:** 06/11/2025
 
 ```mermaid
-Flowchart LR
+graph TD;
     %% Hệ thống BB330G ADN1-HIN
    
     subgraph BB330G ADN1-HIN

@@ -1,4 +1,7 @@
-Welcome to the Mermaid wiki!
+# Sơ Đồ Chuyển Cáp Ứng Cứu - Tuyến BB330G
+**Ngày cập nhật gần nhất:** 06/11/2025
+
+```mermaid
 Flowchart LR
     %% Hệ thống BB330G ADN1-HIN
    

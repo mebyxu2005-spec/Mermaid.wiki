@@ -4,6 +4,9 @@ Một số sơ đồ có thể không hiển thị đúng trên GitHub, nhưng h
 
 ## Sơ đồ luồng đơn giản
 ``` mermaid
+---
+title: My Super Cool Title
+---
 flowchart TD
     A-->B
     A-->C
@@ -11,7 +14,14 @@ flowchart TD
     C-->D
     D-->E
 ```
-
+```mermaid
+%%{init: { "flowchart": { "htmlLabels": true, "curve": "linear" } } }%%
+graph LR
+    A[Square Rect] -- Link text --> B((Circle))
+    A --> C(Round Rect)
+    B --> D{Rhombus}
+    C --> D
+```
 ## Sơ đồ luồng đơn giản, hand drawn style: 
 config:
   look: handDrawn
@@ -27,6 +37,19 @@ flowchart TD
     B-->D
     C-->D
     D-->E
+```
+#
+```mermaid
+%%{init: { "fontFamily": "Trebuchet MS, Verdana, Arial, Sans-Serif" } }%%
+graph TD
+A(Forest) --> B[/Another/]
+A --> C[End]
+  subgraph section
+  B
+  C
+  end
+
+
 ```
 
 ## Sơ đồ luồng với nhiều kết nối

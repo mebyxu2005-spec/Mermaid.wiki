@@ -1,4 +1,5 @@
 
+# Chọn theme
 https://mermaid.js.org/config/theming.html#theme-variables
 
 %%{init: { 'logLevel': 'debug', 'theme': 'base' } }%%
@@ -7,9 +8,20 @@ https://mermaid.js.org/config/theming.html#theme-variables
 %%{init: { 'logLevel': 'debug', 'theme': 'base' } }%%
 graph LR
 A-->B
-
 ```
+theme: 'neutral'
 
+```mermaid
+---
+config:
+  theme: 'neutral'
+  securityLevel: 'loose'
+---
+ 
+graph TD
+    A[Party] -->|Get money| B(Go shopping!!)
+    
+```
 %%{init: { "theme": "forest" } }%%
 ```mermaid
 %%{init: { "theme": "forest" } }%%
@@ -60,17 +72,4 @@ config:
             G
           end
 
-```
-```mermaid
-flowchart LR
-    id["This ❤ Unicode"]
-```
-
-```mermaid
-graph LR
-    A--> B & C & D
-    B--> A & E
-    C--> A & E
-    D--> A & E
-    E--> B & C & D
 ```

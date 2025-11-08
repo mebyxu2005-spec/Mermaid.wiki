@@ -60,7 +60,34 @@ flowchart TD
     style E fill:brown,stroke:black,stroke-width:2px,shadow:shadow
     style F fill:navy,stroke:black,stroke-width:2px,shadow:shadow
 ```
-
+##Sơ đồ luồng tùy chỉnh sử dụng themeVariables:
+```mermaid
+---
+config:
+  theme: 'base'
+  themeVariables:
+    primaryColor: '#BB2528'
+    primaryTextColor: '#fff'
+    primaryBorderColor: '#7C0000'
+    lineColor: '#F8B229'
+    secondaryColor: '#006100'
+    tertiaryColor: '#fff'
+---
+        graph TD
+          A[Christmas] -->|Get money| B(Go shopping)
+          B --> C{Let me think}
+          B --> G[/Another/]
+          C ==>|One| D[Laptop]
+          C -->|Two| E[iPhone]
+          C -->|Three| F[fa:fa-car Car]
+          subgraph section
+            C
+            D
+            E
+            F
+            G
+          end
+```
 ## Sơ đồ luồng với nhiều tùy chọn và mã được sắp xếp gọn gàng
 
 ``` mermaid

@@ -1,5 +1,5 @@
 
-# Chọn theme
+# Chọn thành phần cho chủ đề (theme)
 https://mermaid.js.org/config/theming.html#theme-variables
 
 %%{init: { 'logLevel': 'debug', 'theme': 'base' } }%%

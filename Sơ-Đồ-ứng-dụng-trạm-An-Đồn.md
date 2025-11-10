@@ -33,6 +33,7 @@ graph TD;
         linkStyle 5 stroke-width:5px,stroke: blue
     end
 ```
+## Mô phỏng các điểm đặc biệt của sợi cáp dự phòng ứng cứu
 ```mermaid
 sequenceDiagram
 BTLTT -> Trạm 2T9: Cáp BTLTT
@@ -52,6 +53,8 @@ MX hàn rẽ cáp 24FO tại TMY -> Trạm PSN: Sợi (13,14)/Cáp 24FO đoạn 
 
 MX hàn rẽ cáp 24FO tại TMY ->> Trạm PSN: Độ dài cáp 24FO: 65 Km
 ```
+
+## Mô phỏng đấu chuyển luồng giữa các thiết bị
 ```mermaid
 ---
 title: Chuyển port OAM
@@ -125,4 +128,27 @@ graph LR
     ASBR1 -- đấu tăng 1 -->HCMP1
 
 
+
+```
+
+## Mô phỏng cáp các đơn vị khác nhau: Phức tạp quá không dùng để lập trình được -> Bỏ
+
+```mermaid
+      %%{init: { 'logLevel': 'debug', 'theme': 'default', 'gitGraph': {'mainBranchName': 'CAP_NET3'}, 'themeVariables': {
+              'commitLabelFontSize': '16px'
+       } } }%%
+  gitGraph
+       commit id: "Trạm ADN1" type: HIGHLIGHT tag: "ODF1-15/23,24"
+       commit id: "OCB2T9 - 6,8km" type: REVERSE
+       branch CAP_VNPT_DNG
+       checkout CAP_VNPT_DNG
+       commit id: "Trạm Hòa Cầm - 12,9km"
+       commit id: "Trạm Túy Loan - 21,3Km" type: REVERSE
+       branch CAP_VNPT_QNM
+       checkout CAP_VNPT_QNM
+       commit id: "Nông trường Quyết Thắng - 51,14km"
+       commit id: "VNPT Đông Giang - 90km"
+       commit id: "Trạm Hiên - 90,99km" type: HIGHLIGHT tag: "ODF1-5/3,4"
+       checkout CAP_NET3
+   
 ```
